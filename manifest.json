@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Notion No AI",
+  "version": "0.1.0",
+  "description": "Notion 웹 사이드바의 Notion AI 탭을 숨깁니다.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.notion.so/*",
+        "https://*.notion.so/*",
+        "https://www.notion.com/*",
+        "https://*.notion.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
